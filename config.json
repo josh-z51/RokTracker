@@ -31,5 +31,27 @@
       "config": "C:\\ProgramData\\BlueStacks_nxt\\bluestacks.conf"
     },
     "adb_port": 5555
+  },
+  "map_prototype": {
+    "text_brightness_threshold": 180,
+    "morph_kernel_w": 25,
+    "morph_kernel_h": 5,
+    "min_banner_width": 40,
+    "max_banner_width": 420,
+    "min_banner_height": 12,
+    "max_banner_height": 60,
+    "min_aspect_ratio": 1.5,
+    "max_aspect_ratio": 18.0,
+    "detect_region": [0, 0, 0, 0],
+    "banner_pad": 6,
+    "banner_ocr_threshold": 90,
+    "banner_ocr_invert": true,
+    "tap_anchor_dx": 0,
+    "tap_anchor_dy": 35,
+    "coord_readout_region": [40, 840, 240, 40],
+    "coord_ocr_threshold": 150,
+    "coord_ocr_invert": true,
+    "close_panel_tap": [60, 450],
+    "coord_open_wait": 1.0
   }
 }
